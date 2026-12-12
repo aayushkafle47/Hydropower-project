@@ -1,5 +1,5 @@
 # Project title: Hydropower Energy Estimation Tool
-#### Video Demo: https://youtu.be/NLXihEiIbnw
+#### Video Demo: https://youtu.be/NLXihEiIbn
 
 #### Description:
 The Hydropower Energy Estimation Tool is a Python based application developed to estimate the annual energy generation potential of a run-of-river hydropower plant using the Flow Duration Curve (FDC) method. Hydropower planning requires an understanding of how river discharge varies throughout the year and how much energy can be produced from the available water resources. This tool simplifies that process by allowing users to enter key hydropower design parameters and automatically calculating energy production metrics. The program requires the user to provide the available gross head (m), design discharge (m³/s), plant efficiency (%), and monthly river discharge data. Using these inputs, the program constructs a Flow Duration Curve by sorting river flows in descending order and assigning corresponding percentages of time exceedance. The design discharge is incorporated into the curve through linear interpolation whenever it is not already present in the monthly flow dataset. This ensures that the energy calculation accurately reflects the plant's operating conditions.
